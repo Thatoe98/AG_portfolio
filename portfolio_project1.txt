@@ -1,0 +1,20 @@
+Academic Project | BIM & Construction Management
+Leveraging BIM for Construction Management Enhancement
+6-Storey Reinforced Concrete Building – Case Study
+Overview
+Applied Building Information Modeling (BIM) to improve quantity takeoff accuracy, time efficiency, and workflow flexibility. Compared BIM-based quantity extraction (Revit) with traditional manual methods (AutoCAD + Excel) for a mid-rise RC building.
+Key Skills & Tools
+BIM Modeling (LOD 300) – Autodesk Revit
+Quantity Takeoff & Cost Support
+Manual vs BIM Comparison Analysis
+AutoCAD & Excel for Engineering Calculations
+Key Outcomes
+Achieved higher accuracy and reduced human error using BIM
+Demonstrated faster quantity updates under design changes
+Highlighted BIM’s value in construction management decision-making
+Keywords: BIM · Quantity Takeoff · Construction Management · Revit · RC Structures
+
+Description
+This project investigates the application of Building Information Modeling (BIM) as a tool for enhancing construction management practices, using a 6-storey reinforced concrete building as a case study. The study focuses on evaluating BIM’s effectiveness in quantity takeoff, accuracy, time efficiency, and workflow flexibility, compared with traditional manual methods.
+A LOD 300 structural BIM model was developed using Autodesk Revit, covering key elements such as foundations, columns, beams, slabs, and stairs. Automated quantity takeoff results generated from Revit were systematically compared with manual quantity calculations performed using 2D AutoCAD drawings and Microsoft Excel. The comparison was based on accuracy of quantities, time required for extraction, and adaptability to design changes.
+The findings demonstrate that BIM-based quantity takeoff provides higher accuracy, reduced human error, and significant time savings, particularly when design revisions occur. In contrast, manual methods were more time-consuming and prone to calculation inconsistencies. Overall, the study confirms that BIM is a powerful decision-support tool that enhances efficiency, reliability, and control in construction management, supporting its wider adoption in real-world projects.
